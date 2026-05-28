@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# Environment variables (contains API key - NEVER commit)
+.env
+
+# Vector DBs (local, large files)
+vectra_db/
+chroma_db/
+uploads/
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db

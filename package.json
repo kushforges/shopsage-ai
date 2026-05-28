@@ -1,0 +1,21 @@
+{
+  "name": "shopsage-multimodal-rag",
+  "version": "1.0.0",
+  "description": "Multimodal RAG AI agent for an e-commerce store",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "ingest": "node ingest.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.47.0",
+    "chromadb": "^1.9.3",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "vectra": "^0.12.3"
+  }
+}

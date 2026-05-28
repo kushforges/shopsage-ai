@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSage - Smart Shoe Shopping Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="header-content">
+                <span class="header-icon">👟</span>
+                <div>
+                    <h1>ShopSage</h1>
+                    <p>Your personal shoe shopping assistant</p>
+                </div>
+            </div>
+        </header>
+
+        <main id="chat-history">
+            <!-- Messages will be added here -->
+            <div class="message assistant">
+                <p>Hi there! I'm ShopSage 👋 I can help you find the perfect pair of shoes. Describe what you're looking for, or upload an image of shoes you love!</p>
+            </div>
+        </main>
+
+        <div id="input-container">
+            <div id="preview-area" class="hidden">
+                <img id="image-preview" src="" alt="Preview">
+                <button id="remove-image">×</button>
+            </div>
+            <form id="chat-form">
+                <label for="image-upload" id="attach-btn">📎</label>
+                <input type="file" id="image-upload" accept="image/png, image/jpeg" class="hidden">
+                <input type="text" id="user-input" placeholder="e.g., black formal shoes under $200..." autocomplete="off">
+                <button type="submit" id="send-btn">Send</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
